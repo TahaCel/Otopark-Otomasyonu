@@ -29,4 +29,4 @@ IntelliJ IDEA'da klasörü açın (JDK 8+) ve `src/Main.java` dosyasını çalı
 - `bilesenler`, `Tasarımlar`: tema ve hazır tasarım sınıfları
 
 ## Not
-Proje ders kapsamında geliştirilmiştir; kodun hazırlanmasında üretken yapay zekâ (Claude) kullanılmıştır, ayrıntılar proje raporunda belirtilmiştir.
+Proje ders kapsamında geliştirilmiştir; 
